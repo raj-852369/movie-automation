@@ -32,7 +32,7 @@ TTS backends (--tts): auto (ElevenLabs REST if ELEVENLABS_API_KEY is set,
 else edge-tts), elevenlabs, edge, reuse (--audio-dir with pre-made mp3s:
 hook.mp3, intro1.mp3, f1.mp3, intro2.mp3, f2.mp3, ..., cta.mp3).
 """
-import argparse, json, math, os, random, re, subprocess, sys, urllib.request
+import argparse, json, math, os, random, re, subprocess, sys, time, urllib.request
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 FONT = "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
@@ -90,9 +90,25 @@ def tts_elevenlabs_rest(text, out, key, voice=AJAY, model="eleven_v4"):
         f.write(resp.read())
     return out
 
-def tts_edge(text, out, voice="hi-IN-MadhurNeural"):
-    run(["edge-tts", "--voice", voice, "--text", text, "--write-media", out])
-    return out
+def tts_edge(text, out, voice="hi-IN-MadhurNeural", tries=3):
+    """Free Madhur voice. Microsoft ka free endpoint kabhi-kabhi beech me
+    connection kaat deta hai (rate-limit / datacenter IP) — isliye 3 baar
+    retry, har baar thoda lamba wait (10s, phir 20s). Khaali file bhi fail
+    mani jati hai."""
+    last_err = None
+    for attempt in range(1, tries + 1):
+        try:
+            run(["edge-tts", "--voice", voice, "--text", text, "--write-media", out])
+            if os.path.exists(out) and os.path.getsize(out) > 0:
+                return out
+            raise RuntimeError("edge-tts ne khaali file banayi")
+        except Exception as e:
+            last_err = e
+            if attempt < tries:
+                wait = 10 * attempt
+                print(f"edge-tts try {attempt} fail, {wait}s ruk kar dobara... ({str(e)[:200]})")
+                time.sleep(wait)
+    raise RuntimeError(f"edge-tts {tries} baar fail: {last_err}")
 
 def speed_up(src, out):
     run(["ffmpeg", "-v", "error", "-i", src, "-af", f"atempo={SPEED}",
@@ -115,6 +131,7 @@ def make_voice_lines(lines, workdir, tts, key, audio_dir=None):
             tts_elevenlabs_rest(text, raw, key)
         elif tts == "edge":
             tts_edge(text, raw)
+            time.sleep(2)  # free endpoint ko rate-limit se bachane ke liye
         else:
             raise ValueError(f"unknown tts backend: {tts}")
         speed_up(raw, sped)
