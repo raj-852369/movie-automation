@@ -1,0 +1,1657 @@
+{
+  "facts": [
+    {
+      "caption": "Shahad Kabhi Kharab Nahi Hota — Misr Ki Kabron Mein Mila 3000 Saal Purana Shahad Aaj Bhi Shahad Hi Tha!",
+      "category": "food",
+      "clip": "8802319",
+      "clip_dur": 10.01,
+      "id": "honey",
+      "source": "Smithsonian",
+      "text_hi": "शहद कभी खराब नहीं होता — मिस्र की कब्रों में मिला 3000 साल पुराना शहद आज भी शहद ही था!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Kela Asal Mein Ek Berry Hai, Aur Strawberry Berry Nahi Hai!",
+      "category": "food",
+      "clip": "8802373",
+      "clip_dur": 10.01,
+      "id": "banana",
+      "source": "Live Science",
+      "text_hi": "केला असल में एक बेरी है, और स्ट्रॉबेरी बेरी नहीं है!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Garmiyon Mein Eiffel Tower Kareeb 15 Centimeter Badh Jata Hai!",
+      "category": "history",
+      "clip": "31513528",
+      "clip_dur": 12.23,
+      "id": "eiffel",
+      "source": "The Weather Network",
+      "text_hi": "गर्मियों में एफिल टावर करीब 15 सेंटीमीटर बढ़ जाता है!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Cleopatra Chaand Ke Zyada Kareeb Thi — Pyramid Usse 2500 Saal Pehle Bane The!",
+      "category": "history",
+      "clip": "19502488",
+      "clip_dur": 13.28,
+      "id": "cleopatra",
+      "source": "WorldAtlas",
+      "text_hi": "क्लियोपेट्रा चाँद के ज़्यादा करीब थी — पिरामिड उससे 2500 साल पहले बने थे!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Dharti Par Kareeb 3 Lakh Crore Ped Hain — Hamari Akashganga Ke Taron Se Bhi Zyada!",
+      "category": "nature",
+      "clip": "35349720",
+      "clip_dur": 47.51,
+      "id": "trees",
+      "source": "Nature 2015 / NASA",
+      "text_hi": "धरती पर करीब 3 लाख करोड़ पेड़ हैं — हमारी आकाशगंगा के तारों से भी ज़्यादा!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Shukra Grah Ki Dhuri Par Ghoomne Mein 243 Din Lagte Hain, Sooraj Ka Chakkar Sirf 225 Din Mein!",
+      "category": "space",
+      "clip": "10800208",
+      "clip_dur": 61.0,
+      "crop": true,
+      "id": "venus",
+      "source": "NASA",
+      "text_hi": "शुक्र ग्रह की धुरी पर घूमने में 243 दिन लगते हैं, सूरज का चक्कर सिर्फ 225 दिन में!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Octopus Ke Teen Dil Hote Hain Aur Uska Khoon Neela Hota Hai!",
+      "category": "animals",
+      "clip": "17836505",
+      "clip_dur": 17.32,
+      "id": "octopus",
+      "source": "Smithsonian Magazine",
+      "text_hi": "ऑक्टोपस के तीन दिल होते हैं और उसका खून नीला होता है!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Shark Pedon Se Bhi Purani Hai — Kareeb 45 Crore Saal Purani!",
+      "category": "animals",
+      "clip": "12210147",
+      "clip_dur": 22.09,
+      "id": "shark",
+      "source": "Natural History Museum",
+      "text_hi": "शार्क पेड़ों से भी पुरानी है — करीब 45 करोड़ साल पुरानी!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Wombat duniya ka iklauta janwar hai jo cube shape mein potty karta hai — roz 100 tak!",
+      "category": "animals",
+      "clip": "20616586",
+      "clip_dur": 12.95,
+      "id": "wombat",
+      "source": "National Geographic",
+      "text_hi": "वोम्बैट दुनिया का इकलौता जानवर है जो क्यूब शेप में पॉटी करता है — रोज़ 100 तक!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Sote hue sea otters aksar haath pakad lete hain, taaki lehron mein beh na jaayein!",
+      "category": "animals",
+      "clip": "34213432",
+      "clip_dur": 14.93,
+      "id": "sea_otter",
+      "source": "Denver Museum of Nature & Science",
+      "text_hi": "सोते हुए सी ऑटर्स अक्सर हाथ पकड़ लेते हैं, ताकि लहरों में बह न जाएँ!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Hamara chaand har saal Prithvi se 3.8 centimeter door ja raha hai — dheere-dheere, par lagataar!",
+      "category": "space",
+      "clip": "12172194",
+      "clip_dur": 24.45,
+      "id": "moon_drift",
+      "source": "NASA",
+      "text_hi": "हमारा चाँद हर साल पृथ्वी से 3.8 सेंटीमीटर दूर जा रहा है — धीरे-धीरे, पर लगातार!",
+      "hook_score": 3
+    },
+    {
+      "caption": "Ek madhumakkhi apni poori zindagi mein sirf ek chammach ka baarahvaan hissa shahad banati hai!",
+      "category": "animals",
+      "clip": "37773522",
+      "clip_dur": 12.3,
+      "id": "bees",
+      "source": "UC Davis",
+      "text_hi": "एक मधुमक्खी अपनी पूरी ज़िंदगी में सिर्फ एक चम्मच का बारहवाँ हिस्सा शहद बनाती है!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Billiyaan apni zindagi ka kareeb 70 pratishat hissa sokar bitati hain!",
+      "category": "animals",
+      "clip": "34508555",
+      "clip_dur": 29.5,
+      "id": "cats",
+      "source": "Britannica",
+      "text_hi": "बिल्लियाँ अपनी ज़िंदगी का करीब 70 प्रतिशत हिस्सा सोकर बिताती हैं!",
+      "hook_score": 3
+    },
+    {
+      "caption": "Kutte ki naak ka nishan insaan ki ungliyon ke nishan jitna hi anokha hota hai!",
+      "category": "animals",
+      "clip": "6507676",
+      "clip_dur": 34.2,
+      "id": "dog_nose",
+      "source": "VCA Animal Hospitals",
+      "text_hi": "कुत्ते की नाक का निशान इंसान की उंगलियों के निशान जितना ही अनोखा होता है!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Bacche kareeb 300 haddiyon ke saath paida hote hain, bade hokar sirf 206 reh jati hain!",
+      "category": "body",
+      "clip": "7281355",
+      "clip_dur": 10.0,
+      "id": "baby_bones",
+      "source": "Cleveland Clinic",
+      "text_hi": "बच्चे करीब 300 हड्डियों के साथ पैदा होते हैं, बड़े होकर सिर्फ 206 रह जाती हैं!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Gaajar asal mein baingani rang ki hoti thi, naarangi to baad mein banai gayi!",
+      "category": "food",
+      "clip": "10041367",
+      "clip_dur": 10.8,
+      "id": "carrots",
+      "source": "ZME Science",
+      "text_hi": "गाजर असल में बैंगनी रंग की होती थी, नारंगी तो बाद में बनाई गई!",
+      "hook_score": 3
+    },
+    {
+      "caption": "Seb paani par tairta hai kyonki uska kareeb 25 pratishat hissa hawa hoti hai!",
+      "category": "food",
+      "clip": "5607407",
+      "clip_dur": 15.7,
+      "id": "apple_float",
+      "source": "Penn State Extension",
+      "text_hi": "सेब पानी पर तैरता है क्योंकि उसका करीब 25 प्रतिशत हिस्सा हवा होती है!",
+      "hook_score": 3
+    },
+    {
+      "caption": "Aztec log chocolate ki faliyon ko paise ki tarah istemal karte the!",
+      "category": "food",
+      "clip": "30335428",
+      "clip_dur": 22.2,
+      "id": "chocolate_money",
+      "source": "Cornell University Library",
+      "text_hi": "एज़्टेक लोग चॉकलेट की फलियों को पैसे की तरह इस्तेमाल करते थे!",
+      "hook_score": 3
+    },
+    {
+      "caption": "Sooraj ki roshni ko dharti tak aane mein kareeb 8 minute lagte hain!",
+      "category": "space",
+      "clip": "18303443",
+      "clip_dur": 17.7,
+      "id": "sunlight_8min",
+      "source": "NASA",
+      "text_hi": "सूरज की रोशनी को धरती तक आने में करीब 8 मिनट लगते हैं!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Baans ek din mein kareeb 1 meter tak badh sakta hai!",
+      "category": "nature",
+      "clip": "36367685",
+      "clip_dur": 10.4,
+      "id": "bamboo",
+      "source": "Guinness World Records",
+      "text_hi": "बाँस एक दिन में करीब 1 मीटर तक बढ़ सकता है!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Duniya bhar mein har second kareeb 100 baar bijli kadakti hai!",
+      "category": "nature",
+      "clip": "31945743",
+      "clip_dur": 17.9,
+      "id": "lightning",
+      "source": "National Geographic",
+      "text_hi": "दुनिया भर में हर सेकंड करीब 100 बार बिजली कड़कती है!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Ek baadal ka vazan kareeb 500 ton hota hai, jitna 100 haathiyon ka!",
+      "category": "nature",
+      "clip": "4055514",
+      "clip_dur": 57.9,
+      "id": "cloud_weight",
+      "source": "USGS",
+      "text_hi": "एक बादल का वज़न करीब 500 टन होता है, जितना 100 हाथियों का!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Cheen ki deewaar ko jodne ke liye chipchipe chaawal ka gond istemaal hua tha!",
+      "category": "history",
+      "clip": "39312225",
+      "clip_dur": 19.2,
+      "id": "great_wall",
+      "source": "National Geographic",
+      "text_hi": "चीन की दीवार को जोड़ने के लिए चिपचिपे चावल का गोंद इस्तेमाल हुआ था!",
+      "hook_score": 3
+    },
+    {
+      "caption": "Antarctica duniya ka sabse bada registan hai, Sahara se bhi bada!",
+      "category": "nature",
+      "clip": "30869749",
+      "clip_dur": 16.4,
+      "id": "antarctica_desert",
+      "source": "National Geographic",
+      "text_hi": "अंटार्कटिका दुनिया का सबसे बड़ा रेगिस्तान है, सहारा से भी बड़ा!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Koala Ke Ungliyon Ke Nishan Insan Jaise Hote Hain — Microscope Se Bhi Fark Karna Mushkil Hai!",
+      "category": "animals",
+      "clip": "36134032",
+      "clip_dur": 52.02,
+      "id": "koala",
+      "source": "Live Science / University of Adelaide",
+      "text_hi": "कोआला के उँगलियों के निशान इंसान जैसे होते हैं — माइक्रोस्कोप से भी फर्क करना मुश्किल है!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Giraffe Ki Jeebh Kareeb 45 Centimeter Lambi Hoti Hai — Aur Uska Dil 11 Kilo Ka Hota Hai!",
+      "category": "animals",
+      "clip": "35546918",
+      "clip_dur": 16.67,
+      "id": "giraffe",
+      "source": "TED-Ed / Giraffe Conservation Foundation",
+      "text_hi": "जिराफ़ की जीभ करीब 45 सेंटीमीटर लंबी होती है — और उसका दिल 11 किलो का होता है!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Dolphin Aadhe Dimag Se Soti Hai — Ek Aankh Khuli Rakhti Hai, Taaki Saans Lene Upar Aa Sake!",
+      "category": "animals",
+      "clip": "10136766",
+      "clip_dur": 16.8,
+      "id": "dolphin",
+      "source": "Smithsonian Magazine",
+      "text_hi": "डॉल्फिन आधे दिमाग से सोती है — एक आँख खुली रखती है, ताकि साँस लेने ऊपर आ सके!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Amar Jellyfish Boodhi Hokar Fir Se Bachchi Ban Jati Hai — Aur Ye Chakra Baar-Baar Dohra Sakti Hai!",
+      "category": "animals",
+      "clip": "9711144",
+      "clip_dur": 65.87,
+      "id": "jellyfish",
+      "source": "Natural History Museum, London",
+      "text_hi": "अमर जेलिफ़िश बूढ़ी होकर फिर से बच्ची बन जाती है — और ये चक्र बार-बार दोहरा सकती है!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Haathi Ki Soond Mein Kareeb 40,000 Manspeshiyan Hoti Hain — Aur Ek Bhi Haddi Nahi Hoti!",
+      "category": "animals",
+      "clip": "31427721",
+      "clip_dur": 16.67,
+      "id": "elephant_trunk",
+      "source": "TED-Ed",
+      "text_hi": "हाथी की सूंड में करीब 40,000 मांसपेशियाँ होती हैं — और एक भी हड्डी नहीं होती!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Hummingbird Iklauti Chidiya Hai Jo Peeche Ki Ore Ud Sakti Hai — Uska Dil Ek Minute Mein 1,200 Baar Dhadakta Hai!",
+      "category": "animals",
+      "clip": "13316160",
+      "clip_dur": 31.2,
+      "id": "hummingbird",
+      "source": "EarthSky",
+      "text_hi": "हमिंगबर्ड इकलौती चिड़िया है जो पीछे की ओर उड़ सकती है — उसका दिल एक मिनट में 1,200 बार धड़कता है!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Dhruviya Bhalu Ka Far Asal Mein Safed Nahi Hota — Uske Baal Pardarshi Hote Hain, Aur Tvacha Kaali!",
+      "category": "animals",
+      "clip": "35371254",
+      "clip_dur": 66.62,
+      "id": "polar_bear",
+      "source": "WWF / Polar Bears International",
+      "text_hi": "ध्रुवीय भालू का फर असल में सफ़ेद नहीं होता — उसके बाल पारदर्शी होते हैं, और त्वचा काली!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Neptune Par Hawayein 2,100 Kilometer Prati Ghanta Chalti Hain — Poore Saurmandal Mein Sabse Tez!",
+      "category": "space",
+      "clip": "39431106",
+      "clip_dur": 20.0,
+      "id": "neptune",
+      "source": "NASA",
+      "text_hi": "नेपच्यून पर हवाएँ 2,100 किलोमीटर प्रति घंटा चलती हैं — पूरे सौरमंडल में सबसे तेज़!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Aapka Dil Ek Din Mein Kareeb 1 Lakh Baar Dhadakta Hai — Bina Ruke, Poori Zindagi!",
+      "category": "body",
+      "clip": "5453381",
+      "clip_dur": 22.6,
+      "id": "heart_beats",
+      "source": "Cleveland Clinic",
+      "text_hi": "आपका दिल एक दिन में करीब 1 लाख बार धड़कता है — बिना रुके, पूरी ज़िंदगी!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Mangal Grah Par Suraj Doobte Waqt Aasman Neela Ho Jata Hai — Jabki Din Mein Wo Bhoora Dikhta Hai!",
+      "category": "space",
+      "clip": "18741740",
+      "clip_dur": 15.4,
+      "id": "mars_sunset",
+      "source": "NASA",
+      "text_hi": "मंगल ग्रह पर सूरज डूबते वक्त आसमान नीला हो जाता है — जबकि दिन में वो भूरा दिखता है!",
+      "hook_score": 5
+    },
+    {
+      "caption": "Kuchh Khaas Ghonghe Sookhe Mein 3 Saal Tak So Sakte Hain — Apne Khol Mein Band Hokar, Bina Khaye-Piye!",
+      "category": "animals",
+      "clip": "8225193",
+      "clip_dur": 14.28,
+      "id": "snail",
+      "source": "Indian Express / NDTV",
+      "text_hi": "कुछ खास घोंघे सूखे में 3 साल तक सो सकते हैं — अपने खोल में बंद होकर, बिना खाए-पिए!",
+      "hook_score": 4
+    },
+    {
+      "caption": "Angel Falls Duniya Ka Sabse Uncha Jharna Hai — 979 Meter Uncha, Venezuela Mein!",
+      "category": "nature",
+      "clip": "28798096",
+      "clip_dur": 29.3,
+      "id": "angel_falls",
+      "source": "Guinness World Records",
+      "text_hi": "एंजेल फॉल्स दुनिया का सबसे ऊँचा झरना है — 979 मीटर ऊँचा, वेनेज़ुएला में!",
+      "hook_score": 3
+    },
+    {
+      "id": "ant_strength",
+      "text_hi": "चींटी अपने वज़न से पचास गुना ज़्यादा वज़न उठा सकती है, जैसे इंसान कार उठा ले।",
+      "caption": "Cheenti apne wazan se pachaas guna zyaada wazan utha sakti hai, jaise insaan car utha le.",
+      "clip": "35819958",
+      "clip_dur": 17.52,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "axolotl",
+      "text_hi": "एक्सोलोटल अपने कटे अंग, दिल और दिमाग को बिना निशान के दोबारा उगा लेता है।",
+      "caption": "Axolotl apne kate ang, dil aur dimaag ko bina nishaan ke dobaara uga leta hai.",
+      "clip": "8838030",
+      "clip_dur": 10.79,
+      "source": "Smithsonian Magazine",
+      "category": "animals",
+      "hook_score": 5
+    },
+    {
+      "id": "blue_whale_heart",
+      "text_hi": "नीली व्हेल का दिल 180 किलो का और उसकी जीभ हाथी जितनी भारी होती है।",
+      "caption": "Neeli whale ka dil 180 kilo ka aur uski jeebh haathi jitni bhaari hoti hai.",
+      "clip": "13841194",
+      "clip_dur": 17.26,
+      "source": "Monterey Bay Aquarium",
+      "category": "animals",
+      "hook_score": 5
+    },
+    {
+      "id": "chameleon_tongue",
+      "text_hi": "गिरगिट की जीभ शरीर से दोगुनी लंबी है और 0.07 सेकंड में शिकार पकड़ लेती है।",
+      "caption": "Girgit ki jeebh shareer se doguni lambi hai aur 0.07 second mein shikaar pakad leti hai.",
+      "clip": "5088506",
+      "clip_dur": 10.99,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "cheetah",
+      "text_hi": "चीता तीन सेकंड में शून्य से सौ किलोमीटर प्रति घंटा की रफ़्तार पकड़ लेता है।",
+      "caption": "Cheetah teen second mein shoonya se sau kilometre prati ghanta ki raftaar pakad leta hai.",
+      "clip": "34833591",
+      "clip_dur": 43.46,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "crow_faces",
+      "text_hi": "कौआ इंसानी चेहरा सत्रह साल तक याद रखता है और नाराज़गी बच्चों को बता देता है।",
+      "caption": "Kauwa insaani chehra satrah saal tak yaad rakhta hai aur naraazgi bachchon ko bata deta hai.",
+      "clip": "35903545",
+      "clip_dur": 12.69,
+      "source": "University of Washington",
+      "category": "animals",
+      "hook_score": 5
+    },
+    {
+      "id": "flamingo_pink",
+      "text_hi": "फ्लेमिंगो सफ़ेद पैदा होता है, उसका गुलाबी रंग खाने में मौजूद कैरोटीन से आता है।",
+      "caption": "Flamingo safed paida hota hai, uska gulaabi rang khaane mein maujood carotene se aata hai.",
+      "clip": "39177075",
+      "clip_dur": 14.3,
+      "source": "Britannica",
+      "category": "animals",
+      "hook_score": 3
+    },
+    {
+      "id": "goat_pupils",
+      "text_hi": "बकरी की आयताकार पुतली उसे 340 डिग्री तक देखने देती है, यानी लगभग पीछे तक।",
+      "caption": "Bakri ki aayataakaar putli use 340 degree tak dekhne deti hai, yaani lagbhag peeche tak.",
+      "clip": "5795239",
+      "clip_dur": 22.36,
+      "source": "UC Berkeley",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "hippo_sweat",
+      "text_hi": "दरियाई घोड़े के शरीर से निकलने वाला लाल तरल धूप से बचाने वाली प्राकृतिक सनस्क्रीन है।",
+      "caption": "Dariyaai ghode ke shareer se nikalne wala laal taral dhoop se bachaane wali praakritik sunscreen hai.",
+      "clip": "29211766",
+      "clip_dur": 19.43,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "kangaroo_joey",
+      "text_hi": "कंगारू का बच्चा जन्म पर सिर्फ़ दो सेंटीमीटर लंबा और एक ग्राम से हल्का होता है।",
+      "caption": "Kangaroo ka bachcha janm par sirf do centimetre lamba aur ek gram se halka hota hai.",
+      "clip": "40496671",
+      "clip_dur": 10.38,
+      "source": "Britannica",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "mantis_shrimp",
+      "text_hi": "मैंटिस श्रिम्प का मुक्का गोली जितना तेज़ होता है और काँच तक तोड़ देता है।",
+      "caption": "Mantis shrimp ka mukka goli jitna tez hota hai aur kaanch tak tod deta hai.",
+      "clip": "32997249",
+      "clip_dur": 15.02,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 5,
+      "crop": true
+    },
+    {
+      "id": "ostrich_eye",
+      "text_hi": "शुतुरमुर्ग की आँख उसके दिमाग से बड़ी होती है, ज़मीन के जानवरों में सबसे बड़ी।",
+      "caption": "Shuturmurg ki aankh uske dimaag se badi hoti hai, zameen ke jaanwaron mein sabse badi.",
+      "clip": "31039306",
+      "clip_dur": 10.38,
+      "source": "Guinness World Records",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "owl_eyes",
+      "text_hi": "उल्लू की आँखें नली जैसी होती हैं, इसलिए वह गर्दन 270 डिग्री तक घुमा लेता है।",
+      "caption": "Ullu ki aankhein nali jaisi hoti hain, isliye woh gardan 270 degree tak ghuma leta hai.",
+      "clip": "32798128",
+      "clip_dur": 19.6,
+      "source": "McGill University",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "penguin_pebble",
+      "text_hi": "नर पेंगुइन मादा को कंकड़ भेंट करता है और उसके मानने पर दोनों घोंसला बनाते हैं।",
+      "caption": "Nar penguin maada ko kankad bhent karta hai aur uske maanne par dono ghonsla banaate hain.",
+      "clip": "5592502",
+      "clip_dur": 19.78,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "red_panda_tail",
+      "text_hi": "लाल पांडा सर्दियों में अपनी झबरीली पूँछ को कंबल की तरह लपेटकर सोता है।",
+      "caption": "Laal panda sardiyon mein apni jhabreeli poonchh ko kambal ki tarah lapetkar sota hai.",
+      "clip": "29900748",
+      "clip_dur": 39.93,
+      "source": "Smithsonian Magazine",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "reindeer_eyes",
+      "text_hi": "सर्दियों में रेनडियर की आँखें नीली होती हैं और अँधेरे में 1000 गुना देखती हैं।",
+      "caption": "Sardiyon mein reindeer ki aankhein neeli hoti hain aur andhere mein 1000 guna dekhti hain.",
+      "clip": "18139442",
+      "clip_dur": 31.16,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "sea_turtle_breath",
+      "text_hi": "समुद्री कछुआ सोते समय चार से सात घंटे तक साँस रोके पानी में रह सकता है।",
+      "caption": "Samudri kachhua sote samay chaar se saat ghante tak saans roke paani mein reh sakta hai.",
+      "clip": "32705450",
+      "clip_dur": 14.6,
+      "source": "Natural History Museum",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "seahorse_male",
+      "text_hi": "समुद्री घोड़े में नर अपनी थैली में दो हज़ार बच्चे पालता है और जन्म देता है।",
+      "caption": "Samudri ghode mein nar apni thaili mein do hazaar bachche paalta hai aur janm deta hai.",
+      "clip": "40470273",
+      "clip_dur": 12.43,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 5
+    },
+    {
+      "id": "sloth_breath",
+      "text_hi": "स्लॉथ चालीस मिनट तक साँस रोके रह सकता है, डॉल्फ़िन से भी ज़्यादा देर तक।",
+      "caption": "Sloth chaalees minute tak saans roke reh sakta hai, dolphin se bhi zyaada der tak.",
+      "clip": "36618215",
+      "clip_dur": 29.28,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "starfish",
+      "text_hi": "स्टारफ़िश का न दिमाग होता है न खून, फिर भी कटी बाँह दोबारा उगा लेती है।",
+      "caption": "Starfish ka na dimaag hota hai na khoon, phir bhi kati baanh dobaara uga leti hai.",
+      "clip": "5417186",
+      "clip_dur": 12.51,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 5,
+      "crop": true
+    },
+    {
+      "id": "tiger_stripes",
+      "text_hi": "बाघ की धारियाँ त्वचा पर भी होती हैं और हर बाघ का पैटर्न अनोखा होता है।",
+      "caption": "Baagh ki dhaariyaan twacha par bhi hoti hain aur har baagh ka pattern anokha hota hai.",
+      "clip": "35437372",
+      "clip_dur": 14.57,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 4
+    },
+    {
+      "id": "wood_frog",
+      "text_hi": "वुड फ्रॉग सर्दियों में बर्फ़ बन जाता है और वसंत में फिर ज़िंदा हो उठता है।",
+      "caption": "Wood frog sardiyon mein barf ban jaata hai aur vasant mein phir zinda ho uthta hai.",
+      "clip": "32880082",
+      "clip_dur": 15.02,
+      "source": "National Geographic",
+      "category": "animals",
+      "hook_score": 5
+    },
+    {
+      "caption": "Kele ke kareeb 60% gene ka milta-julta roop insaan ke shareer mein bhi hota hai!",
+      "category": "body",
+      "clip": "8628507",
+      "clip_dur": 23.04,
+      "hook_score": 5,
+      "id": "banana_genes",
+      "source": "National Human Genome Research Institute",
+      "text_hi": "केले के करीब 60% जीन का मिलता-जुलता रूप इंसान के शरीर में भी होता है!"
+    },
+    {
+      "caption": "Aap ek din mein kareeb 20,000 baar palkein jhapkate hain — bina dhyaan diye!",
+      "category": "body",
+      "clip": "7299471",
+      "clip_dur": 10.63,
+      "hook_score": 3,
+      "id": "blink_count",
+      "source": "Healthline",
+      "text_hi": "आप एक दिन में करीब 20,000 बार पलकें झपकाते हैं — बिना ध्यान दिए!"
+    },
+    {
+      "caption": "Dimaag vazan ka sirf 2% hai, par shareer ki 20% oorja akele kha jata hai!",
+      "category": "body",
+      "clip": "35010179",
+      "clip_dur": 10.0,
+      "hook_score": 4,
+      "id": "brain_energy",
+      "source": "Britannica",
+      "text_hi": "दिमाग़ वज़न का सिर्फ 2% है, पर शरीर की 20% ऊर्जा अकेले खा जाता है!"
+    },
+    {
+      "caption": "Aapka shareer har second kareeb 2.5 crore nayi koshikayein banata hai!",
+      "category": "body",
+      "clip": "34913285",
+      "clip_dur": 10.0,
+      "hook_score": 4,
+      "id": "cells_per_second",
+      "source": "OpenCurriculum",
+      "text_hi": "आपका शरीर हर सेकंड करीब 2.5 करोड़ नई कोशिकाएँ बनाता है!"
+    },
+    {
+      "caption": "Aapke shareer ke har ek cell mein 2 meter lamba DNA chhipa hota hai!",
+      "category": "body",
+      "clip": "8279674",
+      "clip_dur": 13.63,
+      "hook_score": 4,
+      "id": "dna_2m",
+      "source": "NIGMS / NIH",
+      "text_hi": "आपके शरीर के हर एक सेल में 2 मीटर लंबा DNA छिपा होता है!"
+    },
+    {
+      "caption": "Aapki aankhein 1 crore se bhi zyada alag-alag rang pehchan sakti hain!",
+      "category": "body",
+      "clip": "20042308",
+      "clip_dur": 10.24,
+      "hook_score": 3,
+      "id": "eye_colors",
+      "source": "MedicalXpress",
+      "text_hi": "आपकी आँखें 1 करोड़ से भी ज़्यादा अलग-अलग रंग पहचान सकती हैं!"
+    },
+    {
+      "caption": "Jangh ki haddi sabse mazboot hai, aapke vazan se 30 guna zyada utha sakti hai!",
+      "category": "body",
+      "clip": "8735841",
+      "clip_dur": 16.56,
+      "hook_score": 4,
+      "id": "femur",
+      "source": "Guinness World Records",
+      "text_hi": "जाँघ की हड्डी सबसे मज़बूत है, आपके वज़न से 30 गुना ज़्यादा उठा सकती है!"
+    },
+    {
+      "caption": "Aapke shareer mein itna loha hai ki usse ek chhoti si keel ban sakti hai!",
+      "category": "body",
+      "clip": "5846394",
+      "clip_dur": 19.96,
+      "hook_score": 4,
+      "id": "iron_nail",
+      "source": "Royal Society of Chemistry",
+      "text_hi": "आपके शरीर में इतना लोहा है कि उससे एक छोटी सी कील बन सकती है!"
+    },
+    {
+      "caption": "Jabde ki maanspeshi sabse taakatvar hai — kaatne ka record 442 kilo ka hai!",
+      "category": "body",
+      "clip": "5834291",
+      "clip_dur": 10.01,
+      "hook_score": 4,
+      "id": "masseter",
+      "source": "Guinness World Records",
+      "text_hi": "जबड़े की मांसपेशी सबसे ताकतवर है — काटने का रिकॉर्ड 442 किलो का है!"
+    },
+    {
+      "caption": "Subah aap raat ke mukable 1 se 2 centimeter lambe hote hain!",
+      "category": "body",
+      "clip": "7628775",
+      "clip_dur": 11.12,
+      "hook_score": 4,
+      "id": "morning_taller",
+      "source": "Times of India",
+      "text_hi": "सुबह आप रात के मुकाबले 1 से 2 सेंटीमीटर लंबे होते हैं!"
+    },
+    {
+      "caption": "Aapke dimaag ke sanket nason mein 400 kilometer prati ghanta ki raftar se daudte hain!",
+      "category": "body",
+      "clip": "19523592",
+      "clip_dur": 26.49,
+      "hook_score": 4,
+      "id": "nerve_speed",
+      "source": "Britannica",
+      "text_hi": "आपके दिमाग़ के संकेत नसों में 400 किलोमीटर प्रति घंटा की रफ़्तार से दौड़ते हैं!"
+    },
+    {
+      "caption": "Aapke dimaag mein kareeb 8,600 crore neuron hain — har ek hazaron se juda hai!",
+      "category": "body",
+      "clip": "35003022",
+      "clip_dur": 10.0,
+      "hook_score": 3,
+      "id": "neurons",
+      "source": "Nature",
+      "text_hi": "आपके दिमाग़ में करीब 8,600 करोड़ न्यूरॉन हैं — हर एक हज़ारों से जुड़ा है!"
+    },
+    {
+      "caption": "Aapki naak 1 lakh crore se bhi zyada alag-alag khushbuyein pehchan sakti hai!",
+      "category": "body",
+      "clip": "9784661",
+      "clip_dur": 21.88,
+      "hook_score": 5,
+      "id": "nose_trillion",
+      "source": "Science",
+      "text_hi": "आपकी नाक 1 लाख करोड़ से भी ज़्यादा अलग-अलग खुशबुएँ पहचान सकती है!"
+    },
+    {
+      "caption": "Poori zindagi mein aap 23,000 liter thook banate hain — ek chhote talaab jitna!",
+      "category": "body",
+      "clip": "6932736",
+      "clip_dur": 16.32,
+      "hook_score": 4,
+      "id": "saliva_lifetime",
+      "source": "Cleveland Clinic",
+      "text_hi": "पूरी ज़िंदगी में आप 23,000 लीटर थूक बनाते हैं — एक छोटे तालाब जितना!"
+    },
+    {
+      "caption": "Aapki tvacha har minute 40,000 cell jhadti hai — saal bhar mein kareeb 4 kilo!",
+      "category": "body",
+      "clip": "6619490",
+      "clip_dur": 11.48,
+      "hook_score": 4,
+      "id": "skin_shed",
+      "source": "KidsHealth",
+      "text_hi": "आपकी त्वचा हर मिनट 40,000 सेल झाड़ती है — साल भर में करीब 4 किलो!"
+    },
+    {
+      "caption": "Duniya ki sabse tez chheenk 167 kilometer prati ghanta ki raftar se nikli thi!",
+      "category": "body",
+      "clip": "5809679",
+      "clip_dur": 10.5,
+      "hook_score": 4,
+      "id": "sneeze_record",
+      "source": "Guinness World Records",
+      "text_hi": "दुनिया की सबसे तेज़ छींक 167 किलोमीटर प्रति घंटा की रफ़्तार से निकली थी!"
+    },
+    {
+      "caption": "Kaan ki sabse chhoti haddi sirf 3 millimeter ki hai — chawal ke daane jitni!",
+      "category": "body",
+      "clip": "8136206",
+      "clip_dur": 12.12,
+      "hook_score": 4,
+      "id": "stapes",
+      "source": "Cleveland Clinic",
+      "text_hi": "कान की सबसे छोटी हड्डी सिर्फ 3 मिलीमीटर की है — चावल के दाने जितनी!"
+    },
+    {
+      "caption": "Pet ka acid 24 ghante mein razor blade ka 37% hissa gala deta hai!",
+      "category": "body",
+      "clip": "32637017",
+      "clip_dur": 23.04,
+      "hook_score": 5,
+      "id": "stomach_acid",
+      "source": "Gastrointestinal Endoscopy",
+      "text_hi": "पेट का एसिड 24 घंटे में रेज़र ब्लेड का 37% हिस्सा गला देता है!"
+    },
+    {
+      "caption": "Pet ki andaruni parat har 3 se 5 din mein poori nayi ban jati hai!",
+      "category": "body",
+      "clip": "5453370",
+      "clip_dur": 15.52,
+      "hook_score": 4,
+      "id": "stomach_lining",
+      "source": "Indian Express",
+      "text_hi": "पेट की अंदरूनी परत हर 3 से 5 दिन में पूरी नई बन जाती है!"
+    },
+    {
+      "caption": "Aapke swaad ke cell har 10 se 14 din mein naye ban jate hain!",
+      "category": "body",
+      "clip": "6252810",
+      "clip_dur": 12.11,
+      "hook_score": 3,
+      "id": "taste_buds",
+      "source": "Scitech",
+      "text_hi": "आपके स्वाद के सेल हर 10 से 14 दिन में नए बन जाते हैं!"
+    },
+    {
+      "caption": "Aapki jeebh ka nishan ungliyon jaisa anokha hota hai — judwaan bachchon ka bhi alag!",
+      "category": "body",
+      "clip": "5599780",
+      "clip_dur": 11.3,
+      "hook_score": 4,
+      "id": "tongue_print",
+      "source": "PMC / NIH",
+      "text_hi": "आपकी जीभ का निशान उँगलियों जैसा अनोखा होता है — जुड़वाँ बच्चों का भी अलग!"
+    },
+    {
+      "caption": "Aapke daanton ki parat shareer ka sabse kathor padarth hai — haddi se bhi zyada sakht!",
+      "category": "body",
+      "clip": "10566365",
+      "clip_dur": 13.43,
+      "hook_score": 3,
+      "id": "tooth_enamel",
+      "source": "Healthline",
+      "text_hi": "आपके दाँतों की परत शरीर का सबसे कठोर पदार्थ है — हड्डी से भी ज़्यादा सख़्त!"
+    },
+    {
+      "caption": "Badam Aadu Ka Rishtedaar Hai — Dono Ek Hi Parivaar Ke Pedon Par Ugte Hain!",
+      "category": "food",
+      "clip": "20584219",
+      "clip_dur": 12.93,
+      "hook_score": 4,
+      "id": "almond_peach",
+      "source": "Britannica",
+      "text_hi": "Badam aadu ka rishtedaar hai — dono ek hi parivaar ke pedon par ugte hain!"
+    },
+    {
+      "caption": "Avocado Asal Mein Ek Berry Hai — Ek Hi Beej Wala Phal, Bilkul Angoor Ki Tarah!",
+      "category": "food",
+      "clip": "7613419",
+      "clip_dur": 51.55,
+      "hook_score": 4,
+      "id": "avocado_berry",
+      "source": "UC Riverside",
+      "text_hi": "Avocado asal mein ek berry hai — ek hi beej wala phal, bilkul angoor ki tarah!"
+    },
+    {
+      "caption": "Kela Halka Sa Radioactive Hota Hai — Usmein Potassium-40 Hota Hai, Par Ye Bilkul Safe Hai!",
+      "category": "food",
+      "clip": "8446800",
+      "clip_dur": 22.95,
+      "hook_score": 5,
+      "id": "banana_radioactive",
+      "source": "Britannica",
+      "text_hi": "Kela halka sa radioactive hota hai — usmein potassium-40 hota hai, par ye bilkul safe hai!"
+    },
+    {
+      "caption": "Duniya Mein Sabse Zyada Chori Hone Wala Khana Cheese Hai — Har Saal 4% Cheese Gayab!",
+      "category": "food",
+      "clip": "6162038",
+      "clip_dur": 17.81,
+      "hook_score": 5,
+      "id": "cheese_stolen",
+      "source": "Smithsonian",
+      "text_hi": "Duniya mein sabse zyada chori hone wala khana cheese hai — har saal 4% cheese gayab!"
+    },
+    {
+      "caption": "Dusre Vishwa Yuddh Mein Coconut Water Ko Emergency Mein Nas Mein Chadhaya Gaya Tha!",
+      "category": "food",
+      "clip": "37060861",
+      "clip_dur": 18.7,
+      "hook_score": 5,
+      "id": "coconut_iv",
+      "source": "ABC Science",
+      "text_hi": "Dusre Vishwa Yuddh mein coconut water ko emergency mein nas mein chadhaya gaya tha!"
+    },
+    {
+      "caption": "Coffee Bean Asal Mein Ek Phal Ki Guthli Hai — Coffee Cherry Ke Andar Ka Beej!",
+      "category": "food",
+      "clip": "8763285",
+      "clip_dur": 22.83,
+      "hook_score": 4,
+      "id": "coffee_fruit",
+      "source": "National Coffee Association",
+      "text_hi": "Coffee bean asal mein ek phal ki guthli hai — coffee cherry ke andar ka beej!"
+    },
+    {
+      "caption": "Kheera 96% Paani Hota Hai — Matlab Kheera Khana Lagbhag Paani Peene Jaisa Hai!",
+      "category": "food",
+      "clip": "6595463",
+      "clip_dur": 15.35,
+      "hook_score": 3,
+      "id": "cucumber_water",
+      "source": "Health.com",
+      "text_hi": "Kheera 96% paani hota hai — matlab kheera khana lagbhag paani peene jaisa hai!"
+    },
+    {
+      "caption": "Baingan Mein Nicotine Hoti Hai — Ek Cigarette Jitni Ke Liye 9 Kilo Baingan Chahiye!",
+      "category": "food",
+      "clip": "8862368",
+      "clip_dur": 28.44,
+      "hook_score": 5,
+      "id": "eggplant_nicotine",
+      "source": "New England Journal of Medicine",
+      "text_hi": "Baingan mein nicotine hoti hai — ek cigarette jitni ke liye 9 kilo baingan chahiye!"
+    },
+    {
+      "caption": "Ice Cream Cone 1904 Mein St. Louis Fair Mein Bana Tha — Waffle Se Mod Kar!",
+      "category": "food",
+      "clip": "5059604",
+      "clip_dur": 15.02,
+      "hook_score": 3,
+      "id": "icecream_cone",
+      "source": "Library of Congress",
+      "text_hi": "Ice cream cone 1904 mein St. Louis Fair mein bana tha — waffle se mod kar!"
+    },
+    {
+      "caption": "1834 Mein Ketchup Dawa Ke Roop Mein Bikta Tha — Pet Ki Bimari Ke Liye!",
+      "category": "food",
+      "clip": "4676469",
+      "clip_dur": 37.84,
+      "hook_score": 5,
+      "id": "ketchup_medicine",
+      "source": "Tasting Table",
+      "text_hi": "1834 mein ketchup dawa ke roop mein bikta tha — pet ki bimari ke liye!"
+    },
+    {
+      "caption": "Pehle Lobster Gareebon Ka Khana Tha — Aaj Wahi Sabse Mehengi Dish Hai!",
+      "category": "food",
+      "clip": "3765075",
+      "clip_dur": 30.31,
+      "crop": true,
+      "hook_score": 4,
+      "id": "lobster_prison",
+      "source": "Culture Trip",
+      "text_hi": "Pehle lobster gareebon ka khana tha — aaj wahi sabse mehengi dish hai!"
+    },
+    {
+      "caption": "Nutella Banane Wali Company Ferrero Duniya Ke 25% Hazelnut Khareed Leti Hai!",
+      "category": "food",
+      "clip": "4386690",
+      "clip_dur": 11.41,
+      "hook_score": 4,
+      "id": "nutella",
+      "source": "BBC",
+      "text_hi": "Nutella banane wali company Ferrero duniya ke 25% hazelnut khareed leti hai!"
+    },
+    {
+      "caption": "Garam Ilakon Mein Santre Pak Kar Bhi Hare Rehte Hain — Thand Unhe Narangi Banati Hai!",
+      "category": "food",
+      "clip": "30013912",
+      "clip_dur": 18.08,
+      "hook_score": 4,
+      "id": "orange_green",
+      "source": "Mashed",
+      "text_hi": "Garam ilakon mein santre pak kar bhi hare rehte hain — thand unhe narangi banati hai!"
+    },
+    {
+      "caption": "Moongphali Ke Tel Se Dynamite Banta Tha — Usi Tel Se Nitroglycerin Banti Thi!",
+      "category": "food",
+      "clip": "10649674",
+      "clip_dur": 12.75,
+      "hook_score": 5,
+      "id": "peanut_dynamite",
+      "source": "Times of India",
+      "text_hi": "मूँगफली के तेल से डायनामाइट बनता था — उसी तेल से नाइट्रोग्लिसरीन बनती थी!"
+    },
+    {
+      "caption": "Kehte Hain Pizza Margherita Rani Margherita Ke Naam Par Bani — Rang Italy Ke Jhande Jaise!",
+      "category": "food",
+      "clip": "30627970",
+      "clip_dur": 11.16,
+      "hook_score": 3,
+      "id": "pizza_margherita",
+      "source": "National Geographic",
+      "text_hi": "Kehte hain Pizza Margherita Rani Margherita ke naam par bani — rang Italy ke jhande jaise!"
+    },
+    {
+      "caption": "Popcorn Ka Dana Phat-te Waqt 3 Feet Tak Upar Uchhal Sakta Hai — Kareeb 1 Meter!",
+      "category": "food",
+      "clip": "7984185",
+      "clip_dur": 20.28,
+      "hook_score": 4,
+      "id": "popcorn_jump",
+      "source": "UCANR",
+      "text_hi": "Popcorn ka dana phat-te waqt 3 feet tak upar uchhal sakta hai — kareeb 1 meter!"
+    },
+    {
+      "caption": "Aloo Antariksh Mein Ugi Pehli Sabzi Hai — NASA Ne Use 1995 Mein Shuttle Mein Ugaya!",
+      "category": "food",
+      "clip": "34459915",
+      "clip_dur": 14.61,
+      "hook_score": 5,
+      "id": "potato_space",
+      "source": "NASA",
+      "text_hi": "Aloo antariksh mein ugi pehli sabzi hai — NASA ne use 1995 mein shuttle mein ugaya!"
+    },
+    {
+      "caption": "1 Kilo Kesar Ke Liye 2 Lakh Phool Chahiye — Duniya Ka Sabse Mehenga Masala!",
+      "category": "food",
+      "clip": "31718045",
+      "clip_dur": 19.67,
+      "hook_score": 5,
+      "id": "saffron",
+      "source": "TU Dresden",
+      "text_hi": "1 kilo kesar ke liye 2 lakh phool chahiye — duniya ka sabse mehenga masala!"
+    },
+    {
+      "caption": "Europe Mein Tamatar Ko 200 Saal Zehreela Mana Gaya — Log Use Khane Se Darte The!",
+      "category": "food",
+      "clip": "7657139",
+      "clip_dur": 11.04,
+      "hook_score": 4,
+      "id": "tomato_poison",
+      "source": "Smithsonian Magazine",
+      "text_hi": "Europe mein tamatar ko 200 saal zehreela mana gaya — log use khane se darte the!"
+    },
+    {
+      "caption": "Sushi Wali Hari Wasabi Aksar Asli Nahi Hoti — Wo Rang Wali Horseradish Hoti Hai!",
+      "category": "food",
+      "clip": "8908336",
+      "clip_dur": 13.44,
+      "hook_score": 5,
+      "id": "wasabi_fake",
+      "source": "NDTV Food",
+      "text_hi": "Sushi wali hari wasabi aksar asli nahi hoti — wo rang wali horseradish hoti hai!"
+    },
+    {
+      "caption": "Tarbooz Mein 92% Paani Hota Hai — Matlab Ek Tarbooz Lagbhag Sirf Paani Hi Hai!",
+      "category": "food",
+      "clip": "5945052",
+      "clip_dur": 16.0,
+      "hook_score": 3,
+      "id": "watermelon_water",
+      "source": "NHS",
+      "text_hi": "Tarbooz mein 92% paani hota hai — matlab ek tarbooz lagbhag sirf paani hi hai!"
+    },
+    {
+      "caption": "Duniya ki pehli programmer ek mahila thin — Ada Lovelace, computer banne se 100 saal pehle!",
+      "category": "history",
+      "clip": "13096728",
+      "clip_dur": 13.1,
+      "hook_score": 4,
+      "id": "ada_lovelace",
+      "source": "National Geographic",
+      "text_hi": "दुनिया की पहली प्रोग्रामर एक महिला थीं — एडा लवलेस, कंप्यूटर बनने से 100 साल पहले!"
+    },
+    {
+      "caption": "Pehli alarm ghadi sirf subah 4 baje hi baj sakti thi — aur kisi waqt nahi!",
+      "category": "history",
+      "clip": "13566476",
+      "clip_dur": 21.79,
+      "hook_score": 4,
+      "id": "alarm_clock",
+      "source": "Atlas Obscura / Wikipedia",
+      "text_hi": "पहली अलार्म घड़ी सिर्फ सुबह 4 बजे ही बज सकती थी — और किसी वक्त नहीं!"
+    },
+    {
+      "caption": "Madhyakaal mein janwaron par mukadme chalte the — ek suar ko phansi bhi hui thi!",
+      "category": "history",
+      "clip": "37662751",
+      "clip_dur": 23.5,
+      "hook_score": 5,
+      "id": "animal_trials",
+      "source": "History Today / London Review of Books",
+      "text_hi": "मध्यकाल में जानवरों पर मुकदमे चलते थे — एक सूअर को फाँसी भी हुई थी!"
+    },
+    {
+      "caption": "Duniya ka pehla crossword 1913 mein chhapa tha — akhbar ka khaali page bharne ke liye!",
+      "category": "history",
+      "clip": "27333464",
+      "clip_dur": 15.0,
+      "hook_score": 3,
+      "id": "crossword_1913",
+      "source": "Smithsonian / Britannica",
+      "text_hi": "दुनिया का पहला क्रॉसवर्ड 1913 में छपा था — अखबार का खाली पेज भरने के लिए!"
+    },
+    {
+      "caption": "Eiffel Tower ko 1909 mein toda jana tha — radio antenna banne se wo bach gaya!",
+      "category": "history",
+      "clip": "32801413",
+      "clip_dur": 12.63,
+      "hook_score": 4,
+      "id": "eiffel_saved",
+      "source": "History.com",
+      "text_hi": "एफिल टावर को 1909 में तोड़ा जाना था — रेडियो एंटीना बनने से वो बच गया!"
+    },
+    {
+      "caption": "1952 mein Einstein ko Israel ka rashtrapati banne ka prastav mila — unhone mana kar diya!",
+      "category": "history",
+      "clip": "6549664",
+      "clip_dur": 14.44,
+      "hook_score": 4,
+      "id": "einstein_president",
+      "source": "Britannica / History.com",
+      "text_hi": "1952 में आइंस्टीन को इज़राइल का राष्ट्रपति बनने का प्रस्ताव मिला — उन्होंने मना कर दिया!"
+    },
+    {
+      "caption": "Duniya ki sabse purani film sirf 2 second ki hai — 1888 mein bani thi!",
+      "category": "history",
+      "clip": "7725219",
+      "clip_dur": 12.22,
+      "hook_score": 4,
+      "id": "first_film",
+      "source": "Guinness World Records",
+      "text_hi": "दुनिया की सबसे पुरानी फिल्म सिर्फ 2 सेकंड की है — 1888 में बनी थी!"
+    },
+    {
+      "caption": "Duniya ki pehli photo kheenchne mein 8 ghante lage the — 1826 mein, France mein!",
+      "category": "history",
+      "clip": "32145580",
+      "clip_dur": 33.53,
+      "hook_score": 4,
+      "id": "first_photo",
+      "source": "Harry Ransom Center / Wikipedia",
+      "text_hi": "दुनिया की पहली फोटो खींचने में 8 घंटे लगे थे — 1826 में, फ्रांस में!"
+    },
+    {
+      "caption": "Duniya ki pehli underground train 1863 mein London mein chali thi — bhaap ke engine se!",
+      "category": "history",
+      "clip": "12153167",
+      "clip_dur": 22.04,
+      "hook_score": 3,
+      "id": "london_underground",
+      "source": "Britannica / Guinness World Records",
+      "text_hi": "दुनिया की पहली अंडरग्राउंड ट्रेन 1863 में लंदन में चली थी — भाप के इंजन से!"
+    },
+    {
+      "caption": "Jab Misr mein pyramid ban rahe the, tab dharti par mammoth bhi ghoom rahe the!",
+      "category": "history",
+      "clip": "34208468",
+      "clip_dur": 21.83,
+      "hook_score": 5,
+      "id": "mammoth_pyramid",
+      "source": "WorldAtlas / Cell 2024 study",
+      "text_hi": "जब मिस्र में पिरामिड बन रहे थे, तब धरती पर मैमथ भी घूम रहे थे!"
+    },
+    {
+      "caption": "63 saal ki teacher barrel mein baithkar Niagara Falls se koodin — aur zinda bach gayin!",
+      "category": "history",
+      "clip": "32854854",
+      "clip_dur": 13.08,
+      "hook_score": 5,
+      "id": "niagara_barrel",
+      "source": "Guinness World Records",
+      "text_hi": "63 साल की टीचर बैरल में बैठकर नियाग्रा फॉल्स से कूदीं — और ज़िंदा बच गईं!"
+    },
+    {
+      "caption": "Nintendo 1889 mein taash ke patte banata tha — video game se 100 saal pehle!",
+      "category": "history",
+      "clip": "8058010",
+      "clip_dur": 19.32,
+      "hook_score": 4,
+      "id": "nintendo_cards",
+      "source": "Britannica / Nintendo official history",
+      "text_hi": "निंटेंडो 1889 में ताश के पत्ते बनाता था — वीडियो गेम से 100 साल पहले!"
+    },
+    {
+      "caption": "Oxford mein padhai 1096 se chal rahi hai — Aztec samrajya se 200 saal pehle!",
+      "category": "history",
+      "clip": "34677869",
+      "clip_dur": 13.44,
+      "hook_score": 5,
+      "id": "oxford_aztec",
+      "source": "Britannica / Smithsonian Magazine",
+      "text_hi": "ऑक्सफोर्ड में पढ़ाई 1096 से चल रही है — एज़्टेक साम्राज्य से 200 साल पहले!"
+    },
+    {
+      "caption": "Kaagaz ke note China mein bane — 7th sadi mein, sikkon ki jagah lene ke liye!",
+      "category": "history",
+      "clip": "39968050",
+      "clip_dur": 19.5,
+      "hook_score": 3,
+      "id": "paper_money",
+      "source": "Guinness World Records",
+      "text_hi": "कागज़ के नोट चीन में बने — 7वीं सदी में, सिक्कों की जगह लेने के लिए!"
+    },
+    {
+      "caption": "Duniya ki sabse purani university ek mahila ne banwayi thi — 859 mein Morocco mein!",
+      "category": "history",
+      "clip": "40165021",
+      "clip_dur": 19.2,
+      "hook_score": 4,
+      "id": "qarawiyyin",
+      "source": "Guinness World Records / UNESCO",
+      "text_hi": "दुनिया की सबसे पुरानी यूनिवर्सिटी एक महिला ने बनवाई थी — 859 में मोरक्को में!"
+    },
+    {
+      "caption": "'Robot' shabd Czech bhasha se aaya hai — 'robota' matlab zabardasti ki mazdoori!",
+      "category": "history",
+      "clip": "8087311",
+      "clip_dur": 23.72,
+      "hook_score": 4,
+      "id": "robot_word",
+      "source": "Britannica",
+      "text_hi": "'रोबोट' शब्द चेक भाषा से आया है — 'रोबोटा' मतलब ज़बरदस्ती की मज़दूरी!"
+    },
+    {
+      "caption": "Prachin Rome mein log peshab se kulla karte the — daant safed karne ke liye!",
+      "category": "history",
+      "clip": "36398899",
+      "clip_dur": 13.05,
+      "hook_score": 5,
+      "id": "roman_urine",
+      "source": "Smithsonian Magazine",
+      "text_hi": "प्राचीन रोम में लोग पेशाब से कुल्ला करते थे — दाँत सफेद करने के लिए!"
+    },
+    {
+      "caption": "Sabse chhoti jung sirf 38 minute chali — 1896 mein Britain aur Zanzibar ke beech!",
+      "category": "history",
+      "clip": "14124681",
+      "clip_dur": 15.85,
+      "hook_score": 5,
+      "id": "shortest_war",
+      "source": "Guinness World Records",
+      "text_hi": "सबसे छोटी जंग सिर्फ 38 मिनट चली — 1896 में ब्रिटेन और ज़ंज़ीबार के बीच!"
+    },
+    {
+      "caption": "Statue of Liberty pehle bhoori thi — taambe ki, hawa se hari hui!",
+      "category": "history",
+      "clip": "34423898",
+      "clip_dur": 13.3,
+      "hook_score": 3,
+      "id": "statue_liberty",
+      "source": "NPS / LibreTexts Chemistry",
+      "text_hi": "स्टैच्यू ऑफ लिबर्टी पहले भूरी थी — ताँबे की, हवा से हरी हुई!"
+    },
+    {
+      "caption": "Viking Columbus se 500 saal pehle America pahunch gaye the — Leif Erikson ke saath!",
+      "category": "history",
+      "clip": "36575613",
+      "clip_dur": 21.69,
+      "hook_score": 4,
+      "id": "viking_america",
+      "source": "HistoryExtra / Smithsonian NMNH",
+      "text_hi": "वाइकिंग कोलंबस से 500 साल पहले अमेरिका पहुँच गए थे — लीफ एरिक्सन के साथ!"
+    },
+    {
+      "caption": "1816 mein garmi aayi nahi — June mein barf giri thi, jwalamukhi phatne ki wajah se!",
+      "category": "history",
+      "clip": "11424211",
+      "clip_dur": 13.7,
+      "hook_score": 4,
+      "id": "year_no_summer",
+      "source": "NPS / Britannica",
+      "text_hi": "1816 में गर्मी आई नहीं — जून में बर्फ गिरी थी, ज्वालामुखी फटने की वजह से!"
+    },
+    {
+      "caption": "Atacama registan itna sookha hai ki kuch jagahon par paanch sau saal se baarish nahin hui.",
+      "category": "nature",
+      "clip": "3059046",
+      "clip_dur": 19.61,
+      "hook_score": 4,
+      "id": "atacama_driest",
+      "source": "National Geographic",
+      "text_hi": "अटाकामा रेगिस्तान इतना सूखा है कि कुछ जगहों पर पाँच सौ साल से बारिश नहीं हुई।"
+    },
+    {
+      "caption": "Dhruviya jyoti tab banti hai jab sooraj ki hawaayein dharti ke chumbakiya kshetra se takraati hain.",
+      "category": "nature",
+      "clip": "40449011",
+      "clip_dur": 10.8,
+      "hook_score": 3,
+      "id": "aurora",
+      "source": "NASA",
+      "text_hi": "ध्रुवीय ज्योति तब बनती है जब सूरज की हवाएँ धरती के चुंबकीय क्षेत्र से टकराती हैं।"
+    },
+    {
+      "caption": "Antarctica mein khoon jaisa laal jharna hai, kyunki lohe ka paani hawa se jung khaata hai.",
+      "category": "nature",
+      "clip": "26732070",
+      "clip_dur": 17.55,
+      "hook_score": 5,
+      "id": "blood_falls",
+      "source": "Smithsonian",
+      "text_hi": "अंटार्कटिका में खून जैसा लाल झरना है, क्योंकि लोहे का पानी हवा से जंग खाता है।"
+    },
+    {
+      "caption": "Mrit Saagar ka paani samandar se das guna namkeen hai, isliye ismein aap doob nahin sakte.",
+      "category": "nature",
+      "clip": "6496485",
+      "clip_dur": 15.68,
+      "crop": true,
+      "hook_score": 4,
+      "id": "dead_sea",
+      "source": "NDTV",
+      "text_hi": "मृत सागर का पानी समंदर से दस गुना नमकीन है, इसलिए इसमें आप डूब नहीं सकते।"
+    },
+    {
+      "caption": "Everest har saal chaar millimeter badhta hai, kyunki Bharat ki plate Asia se takra rahi hai.",
+      "category": "nature",
+      "clip": "38246027",
+      "clip_dur": 20.0,
+      "hook_score": 4,
+      "id": "everest_grows",
+      "source": "India TV News",
+      "text_hi": "एवरेस्ट हर साल चार मिलीमीटर बढ़ता है, क्योंकि भारत की प्लेट एशिया से टकरा रही है।"
+    },
+    {
+      "caption": "Duniya ke sabse bade ped General Sherman ki umr 2200 saal aur oonchaai 84 meter hai.",
+      "category": "nature",
+      "clip": "10644471",
+      "clip_dur": 35.0,
+      "hook_score": 4,
+      "id": "general_sherman",
+      "source": "National Park Service",
+      "text_hi": "दुनिया के सबसे बड़े पेड़ जनरल शर्मन की उम्र 2200 साल और ऊँचाई 84 मीटर है।"
+    },
+    {
+      "caption": "Great Barrier Reef dharti ki sabse badi jeevit sanrachna hai, jo antariksh se bhi dikhti hai.",
+      "category": "nature",
+      "clip": "40386901",
+      "clip_dur": 20.17,
+      "hook_score": 5,
+      "id": "great_barrier_reef",
+      "source": "ESA",
+      "text_hi": "ग्रेट बैरियर रीफ़ धरती की सबसे बड़ी जीवित संरचना है, जो अंतरिक्ष से भी दिखती है।"
+    },
+    {
+      "caption": "Baikal jheel duniya ki sabse gehri jheel hai, jismein duniya ka bees pratishat taaza paani hai.",
+      "category": "nature",
+      "clip": "7127587",
+      "clip_dur": 11.5,
+      "hook_score": 4,
+      "id": "lake_baikal",
+      "source": "UNESCO",
+      "text_hi": "बैकाल झील दुनिया की सबसे गहरी झील है, जिसमें दुनिया का बीस प्रतिशत ताज़ा पानी है।"
+    },
+    {
+      "caption": "Mariana khaai itni gehri hai ki Everest bhi do kilometer paani ke neeche doob jaayega.",
+      "category": "nature",
+      "clip": "30474578",
+      "clip_dur": 14.8,
+      "hook_score": 5,
+      "id": "mariana_trench",
+      "source": "NOAA",
+      "text_hi": "मारियाना खाई इतनी गहरी है कि एवरेस्ट भी दो किलोमीटर पानी के नीचे डूब जाएगा।"
+    },
+    {
+      "caption": "Sahara registan mein bhi barf gir chuki hai, aur ret ke teele safed ho gaye the.",
+      "category": "nature",
+      "clip": "36259621",
+      "clip_dur": 12.87,
+      "hook_score": 4,
+      "id": "sahara_snow",
+      "source": "NASA",
+      "text_hi": "सहारा रेगिस्तान में भी बर्फ़ गिर चुकी है, और रेत के टीले सफ़ेद हो गए थे।"
+    },
+    {
+      "caption": "Jungle ke ped zameen ke neeche phaphoond ke jaal se judkar poshak tatva baantte hain.",
+      "category": "nature",
+      "clip": "10373029",
+      "clip_dur": 15.0,
+      "hook_score": 4,
+      "id": "wood_wide_web",
+      "source": "Nature",
+      "text_hi": "जंगल के पेड़ ज़मीन के नीचे फफूंद के जाल से जुड़कर पोषक तत्व बाँटते हैं।"
+    },
+    {
+      "caption": "Shareer 99.99 pratishat khaali jagah hai, aur poori manavta ek cheeni ke daane mein sama jaayegi.",
+      "category": "science",
+      "clip": "34551471",
+      "clip_dur": 10.0,
+      "hook_score": 4,
+      "id": "atoms_empty",
+      "source": "ScienceAlert",
+      "text_hi": "शरीर 99.99 प्रतिशत खाली जगह है, और पूरी मानवता एक चीनी के दाने में समा जाएगी।"
+    },
+    {
+      "caption": "Shatranj ki sambhaavit chaalein brahmand ke parmaanuon se bhi zyaada hain, lagbhag das ki ghaat 120.",
+      "category": "science",
+      "clip": "6600012",
+      "clip_dur": 16.96,
+      "hook_score": 5,
+      "id": "chess_games",
+      "source": "Chess.com",
+      "text_hi": "शतरंज की संभावित चालें ब्रह्मांड के परमाणुओं से भी ज़्यादा हैं, लगभग दस की घात 120।"
+    },
+    {
+      "caption": "Shareer ka saara DNA phailaayein to woh sooraj tak jaakar 60 baar waapas aa jaayega.",
+      "category": "science",
+      "clip": "18069473",
+      "clip_dur": 15.0,
+      "hook_score": 4,
+      "id": "dna_sun",
+      "source": "Newswise",
+      "text_hi": "शरीर का सारा डीएनए फैलाएँ तो वह सूरज तक जाकर 60 बार वापस आ जाएगा।"
+    },
+    {
+      "caption": "Kaanch na taral hai na thos, woh anaakaar thos hai jiski koi crystal sanrachna nahin hoti.",
+      "category": "science",
+      "clip": "13986562",
+      "clip_dur": 300.01,
+      "hook_score": 3,
+      "id": "glass_amorphous",
+      "source": "Scientific American",
+      "text_hi": "काँच न तरल है न ठोस, वह अनाकार ठोस है जिसकी कोई क्रिस्टल संरचना नहीं होती।"
+    },
+    {
+      "caption": "Garam paani kabhi-kabhi thande paani se pehle jam jaata hai, jise Mpemba prabhaav kehte hain.",
+      "category": "science",
+      "clip": "7127511",
+      "clip_dur": 16.8,
+      "hook_score": 4,
+      "id": "mpemba",
+      "source": "New Scientist",
+      "text_hi": "गरम पानी कभी-कभी ठंडे पानी से पहले जम जाता है, जिसे म्पेम्बा प्रभाव कहते हैं।"
+    },
+    {
+      "caption": "0.1 millimeter ka kaagaz 42 baar modne par chaand se bhi aage nikal jaata hai.",
+      "category": "science",
+      "clip": "7551211",
+      "clip_dur": 18.48,
+      "hook_score": 5,
+      "id": "paper_fold",
+      "source": "Scientific American",
+      "text_hi": "0.1 मिलीमीटर का काग़ज़ 42 बार मोड़ने पर चाँद से भी आगे निकल जाता है।"
+    },
+    {
+      "caption": "Paani mein aawaaz hawa se chaar guna tez chalti hai, whale door se baat karti hain.",
+      "category": "science",
+      "clip": "12523779",
+      "clip_dur": 10.57,
+      "hook_score": 3,
+      "id": "sound_water",
+      "source": "Science Learn NZ",
+      "text_hi": "पानी में आवाज़ हवा से चार गुना तेज़ चलती है, व्हेल दूर से बात करती हैं।"
+    },
+    {
+      "caption": "Paani ka ek aisa bindu hai jahan barf, paani aur bhaap ek saath maujood rehte hain.",
+      "category": "science",
+      "clip": "14461055",
+      "clip_dur": 13.74,
+      "hook_score": 4,
+      "id": "triple_point",
+      "source": "NIST",
+      "text_hi": "पानी का एक ऐसा बिंदु है जहाँ बर्फ़, पानी और भाप एक साथ मौजूद रहते हैं।"
+    },
+    {
+      "caption": "Hamari aakashganga kareeb 4 arab saal baad Andromeda se takra sakti hai!",
+      "category": "space",
+      "clip": "16829181",
+      "clip_dur": 10.05,
+      "hook_score": 4,
+      "id": "andromeda_collision",
+      "source": "NASA",
+      "text_hi": "हमारी आकाशगंगा करीब 4 अरब साल बाद एंड्रोमेडा से टकरा सकती है!"
+    },
+    {
+      "caption": "55 Cancri e grah ek tihai heere ka bana hai — vaigyanikon ka anumaan hai!",
+      "category": "space",
+      "clip": "39430188",
+      "clip_dur": 20.0,
+      "hook_score": 5,
+      "id": "diamond_planet",
+      "source": "Yale University",
+      "text_hi": "55 कैंक्री ई ग्रह एक तिहाई हीरे का बना है — वैज्ञानिकों का अनुमान है!"
+    },
+    {
+      "caption": "Brihaspati ke chaand Europa mein dharti ke saare mahasagaron se doguna paani hai!",
+      "category": "space",
+      "clip": "33684742",
+      "clip_dur": 10.71,
+      "hook_score": 5,
+      "id": "europa_water",
+      "source": "NASA",
+      "text_hi": "बृहस्पति के चाँद यूरोपा में धरती के सारे महासागरों से दोगुना पानी है!"
+    },
+    {
+      "caption": "Brihaspati ka laal dhabba dharti se bada toofan hai, jo 300 saal se chal raha hai!",
+      "category": "space",
+      "clip": "4702442",
+      "clip_dur": 20.1,
+      "crop": true,
+      "hook_score": 5,
+      "id": "great_red_spot",
+      "source": "NASA",
+      "text_hi": "बृहस्पति का लाल धब्बा धरती से बड़ा तूफ़ान है, जो 300 साल से चल रहा है!"
+    },
+    {
+      "caption": "Antariksh station ke yaatri ek din mein 16 baar suryoday dekhte hain!",
+      "category": "space",
+      "clip": "39433173",
+      "clip_dur": 20.0,
+      "hook_score": 4,
+      "id": "iss_sunrises",
+      "source": "NASA",
+      "text_hi": "अंतरिक्ष स्टेशन के यात्री एक दिन में 16 बार सूर्योदय देखते हैं!"
+    },
+    {
+      "caption": "Brihaspati par ek din sirf 10 ghante ka hota hai — sabse tez ghoomne wala grah!",
+      "category": "space",
+      "clip": "855835",
+      "clip_dur": 15.03,
+      "crop": true,
+      "hook_score": 3,
+      "id": "jupiter_day",
+      "source": "NASA",
+      "text_hi": "बृहस्पति पर एक दिन सिर्फ 10 घंटे का होता है — सबसे तेज़ घूमने वाला ग्रह!"
+    },
+    {
+      "caption": "Sooraj ke sabse kareeb Budh par bhi barf hai — uske dhruvon ke gaddhon mein chhipi!",
+      "category": "space",
+      "clip": "32515111",
+      "clip_dur": 10.86,
+      "hook_score": 5,
+      "id": "mercury_ice",
+      "source": "NASA",
+      "text_hi": "सूरज के सबसे करीब बुध पर भी बर्फ़ है — उसके ध्रुवों के गड्ढों में छिपी!"
+    },
+    {
+      "caption": "Chaand par Apollo yaatriyon ke pairon ke nishaan laakhon saal tak mitenge nahi!",
+      "category": "space",
+      "clip": "36963635",
+      "clip_dur": 20.0,
+      "hook_score": 4,
+      "id": "moon_footprints",
+      "source": "NASA",
+      "text_hi": "चाँद पर अपोलो यात्रियों के पैरों के निशान लाखों साल तक मिटेंगे नहीं!"
+    },
+    {
+      "caption": "Chaand ki roshni ko dharti tak aane mein sirf 1.3 second lagte hain!",
+      "category": "space",
+      "clip": "36407833",
+      "clip_dur": 30.04,
+      "hook_score": 3,
+      "id": "moon_light",
+      "source": "NASA",
+      "text_hi": "चाँद की रोशनी को धरती तक आने में सिर्फ 1.3 सेकंड लगते हैं!"
+    },
+    {
+      "caption": "Neptune ka ek saal dharti ke 165 saal ke barabar hota hai!",
+      "category": "space",
+      "clip": "854301",
+      "clip_dur": 59.99,
+      "crop": true,
+      "hook_score": 4,
+      "id": "neptune_year",
+      "source": "NASA",
+      "text_hi": "नेपच्यून का एक साल धरती के 165 साल के बराबर होता है!"
+    },
+    {
+      "caption": "Neutron taare ka ek chammach padaarth kareeb ek arab ton vazni hota hai!",
+      "category": "space",
+      "clip": "39604947",
+      "clip_dur": 14.0,
+      "hook_score": 5,
+      "id": "neutron_star_spoon",
+      "source": "NASA",
+      "text_hi": "न्यूट्रॉन तारे का एक चम्मच पदार्थ करीब एक अरब टन वज़नी होता है!"
+    },
+    {
+      "caption": "Mangal ka Olympus Mons Everest se teen guna uncha hai — saurmandal ka sabse bada jwalamukhi!",
+      "category": "space",
+      "clip": "32486336",
+      "clip_dur": 31.53,
+      "hook_score": 4,
+      "id": "olympus_mons",
+      "source": "NASA",
+      "text_hi": "मंगल का ओलिंपस मॉन्स एवरेस्ट से तीन गुना ऊँचा है — सौरमंडल का सबसे बड़ा ज्वालामुखी!"
+    },
+    {
+      "caption": "Pluto 1930 se sooraj ke chakkar mein hai, par ek chakkar bhi poora nahi hua!",
+      "category": "space",
+      "clip": "10800205",
+      "clip_dur": 61.03,
+      "crop": true,
+      "hook_score": 4,
+      "id": "pluto_orbit",
+      "source": "NASA",
+      "text_hi": "प्लूटो 1930 से सूरज के चक्कर में है, पर एक चक्कर भी पूरा नहीं हुआ!"
+    },
+    {
+      "caption": "Hamari aakashganga ke beech mein ek black hole hai, jo 40 lakh sooraj jitna bhaari hai!",
+      "category": "space",
+      "clip": "39608091",
+      "clip_dur": 14.0,
+      "hook_score": 5,
+      "id": "sagittarius_blackhole",
+      "source": "NASA",
+      "text_hi": "हमारी आकाशगंगा के बीच में एक ब्लैक होल है, जो 40 लाख सूरज जितना भारी है!"
+    },
+    {
+      "caption": "Shani grah paani par tair sakta hai — uska ghanatva paani se bhi kam hai!",
+      "category": "space",
+      "clip": "30416317",
+      "clip_dur": 10.0,
+      "crop": true,
+      "hook_score": 5,
+      "id": "saturn_floats",
+      "source": "NASA",
+      "text_hi": "शनि ग्रह पानी पर तैर सकता है — उसका घनत्व पानी से भी कम है!"
+    },
+    {
+      "caption": "Shani ke 274 chaand hain — saurmandal mein sabse zyada, aur ginti badhti ja rahi hai!",
+      "category": "space",
+      "clip": "30414950",
+      "clip_dur": 10.0,
+      "crop": true,
+      "hook_score": 4,
+      "id": "saturn_moons",
+      "source": "IAU",
+      "text_hi": "शनि के 274 चाँद हैं — सौरमंडल में सबसे ज़्यादा, और गिनती बढ़ती जा रही है!"
+    },
+    {
+      "caption": "Sooraj mein saurmandal ka 99.86 pratishat vazan hai — baaki sab kuchh milkar sirf 0.14 pratishat!",
+      "category": "space",
+      "clip": "12336936",
+      "clip_dur": 30.93,
+      "crop": true,
+      "hook_score": 4,
+      "id": "sun_mass",
+      "source": "NASA",
+      "text_hi": "सूरज में सौरमंडल का 99.86 प्रतिशत वज़न है — बाकी सब कुछ मिलकर सिर्फ 0.14 प्रतिशत!"
+    },
+    {
+      "caption": "Sooraj ke andar kareeb 13 lakh dhartiyaan sama sakti hain — itna bada hai wo!",
+      "category": "space",
+      "clip": "40247704",
+      "clip_dur": 10.0,
+      "hook_score": 5,
+      "id": "sun_million_earths",
+      "source": "NASA",
+      "text_hi": "सूरज के अंदर करीब 13 लाख धरतियाँ समा सकती हैं — इतना बड़ा है वो!"
+    },
+    {
+      "caption": "Shani ke chaand Titan par paani nahi, methane ki jheelein aur nadiyaan behti hain!",
+      "category": "space",
+      "clip": "19793799",
+      "clip_dur": 16.92,
+      "hook_score": 4,
+      "id": "titan_lakes",
+      "source": "NASA",
+      "text_hi": "शनि के चाँद टाइटन पर पानी नहीं, मीथेन की झीलें और नदियाँ बहती हैं!"
+    },
+    {
+      "caption": "Dekha ja sakne wala brahmand 93 arab prakash-varsh chauda hai — aur lagataar phail raha hai!",
+      "category": "space",
+      "clip": "14209304",
+      "clip_dur": 10.75,
+      "hook_score": 4,
+      "id": "universe_size",
+      "source": "Britannica",
+      "text_hi": "देखा जा सकने वाला ब्रह्मांड 93 अरब प्रकाश-वर्ष चौड़ा है — और लगातार फैल रहा है!"
+    },
+    {
+      "caption": "Uranus par ek mausam 21 saal chalta hai, kyonki wo letkar ghoomta hai!",
+      "category": "space",
+      "clip": "39431915",
+      "clip_dur": 20.0,
+      "hook_score": 4,
+      "id": "uranus_sideways",
+      "source": "NASA",
+      "text_hi": "यूरेनस पर एक मौसम 21 साल चलता है, क्योंकि वो लेटकर घूमता है!"
+    },
+    {
+      "caption": "Shukra sooraj ke sabse kareeb nahi, phir bhi sabse garam grah hai — 465 degree!",
+      "category": "space",
+      "clip": "37944582",
+      "clip_dur": 10.0,
+      "hook_score": 4,
+      "id": "venus_hottest",
+      "source": "NASA",
+      "text_hi": "शुक्र सूरज के सबसे करीब नहीं, फिर भी सबसे गर्म ग्रह है — 465 डिग्री!"
+    },
+    {
+      "caption": "Voyager 1 se signal ko dharti tak aane mein poora ek din lagta hai!",
+      "category": "space",
+      "clip": "854268",
+      "clip_dur": 57.15,
+      "crop": true,
+      "hook_score": 4,
+      "id": "voyager_farthest",
+      "source": "NASA",
+      "text_hi": "वॉयेजर 1 से सिग्नल को धरती तक आने में पूरा एक दिन लगता है!"
+    }
+  ]
+}
