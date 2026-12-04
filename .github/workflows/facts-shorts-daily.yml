@@ -81,7 +81,9 @@ jobs:
       - name: Videos Drive me upload karo
         if: ${{ env.HAS_RCLONE == 'true' }}
         run: |
-          rclone copy facts_shorts/out/ gdrive:FactsShorts/ --include "{facts_shorts_*.mp4,upload_pack_*.txt,manifest_*.json}" --progress
+          # Video file ka naam hi SEO title hai ("Video N - ... #tags.mp4"),
+          # isliye mp4 pattern "Video *.mp4" hai — purana facts_shorts_*.mp4 nahi.
+          rclone copy facts_shorts/out/ gdrive:FactsShorts/ --include "Video *.mp4" --include "upload_pack_*.txt" --include "manifest_*.json" --progress
           rclone copy facts_shorts/state.json gdrive:FactsShorts/ || echo "state upload fail"
           echo "Drive me aa gayi: gdrive:FactsShorts/"
 
