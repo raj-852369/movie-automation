@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Facts Shorts automation builder — format v3 (2026-11-30) + 2026-12-01 updates.
+"""Facts Shorts automation builder — format v4 (2026-12-04).
 
 Format rules:
 - FULL-VOICE captions: every spoken word appears on screen, chunked into
@@ -8,18 +8,25 @@ Format rules:
   then the fact content plays over its clip.
 - 8 ROTATING FACT-card effects: effect index = video_index % 8, so consecutive
   videos never repeat the same card effect; it repeats only after 8 videos.
-- HOOK = BEST FACT: the fact with the highest hook_score opens the video —
-  its own text + clip play first (no generic hook line). The rest become
-  numbered facts. hook_score 1-5 in the bank (5 = can't-scroll-past).
-- VOICE: Madhur (hi-IN-MadhurNeural) via free edge-tts at 1.10x. No key,
+- NO HOOK (v4): the best-fact hook segment is CUT. Video opens straight with
+  a curious "Kya aapko pata hai?" opener (SSML: pitch +18%, emphasis on
+  "pata hai", 300ms pause — jaise kuch bada batane wala ho), over the first
+  fact's clip, then numbered facts (Fact 1, 2, 3...). hook_score is still
+  used for the TITLE: the best fact's caption becomes the title.
+- VOICE: Madhur (hi-IN-MadhurNeural) via free edge-tts at 1.25x. No key,
   no credits. (--tts edge; --tts auto still switches to ElevenLabs if a key
-  is set, --tts elevenlabs forces Ajay.)
+  is set, --tts elevenlabs forces Ajay.) Fact lines get a light pitch lift
+  (+6%) via SSML on edge-tts only, so the delivery sounds livelier, not flat.
 - WATERMARK: channel name drifts diagonally (top-left -> bottom-right ->
   top-left) for the whole video, subtle 40% opacity so it never blocks
   the video. Set CHANNEL_NAME below, or the CHANNEL_NAME env var, or
   --watermark. Empty = no watermark.
 - Length 15-30s, 3-5 facts per video, native vertical Pexels clips only
   (no blur-fill, no loop, each frame used once), crf 18.
+- FILENAMES: video file ka naam hi SEO title hai —
+  'Video N | <best fact> 😱 ... #tags.mp4' (| Windows ke liye '-' ban jata
+  hai, baaki sab same). Upload pack me title NAHI hota, sirf description +
+  hashtags. Har video ka naam unique rehta hai (Video N alag hota hai).
 
 Bank schema: {"facts": [{"id", "text_hi", "caption", "clip", "clip_dur",
 "source", "category", "hook_score", optional "crop": true}]}
@@ -30,7 +37,7 @@ Bank schema: {"facts": [{"id", "text_hi", "caption", "clip", "clip_dur",
 
 TTS backends (--tts): auto (ElevenLabs REST if ELEVENLABS_API_KEY is set,
 else edge-tts), elevenlabs, edge, reuse (--audio-dir with pre-made mp3s:
-hook.mp3, intro1.mp3, f1.mp3, intro2.mp3, f2.mp3, ..., cta.mp3).
+opener.mp3, intro1.mp3, f1.mp3, intro2.mp3, f2.mp3, ..., cta.mp3).
 """
 import argparse, json, math, os, random, re, subprocess, sys, time, urllib.request
 
@@ -40,7 +47,7 @@ W, H = 1080, 1920
 GOLD = (255, 215, 0, 255)
 WHITE = (255, 255, 255, 255)
 AJAY = "YBBkra773die41zqs6qu"
-SPEED = 1.10
+SPEED = 1.25
 
 # Watermark: channel name "Secret Fact" set hai. Badalna ho to yahan badlo.
 # Naam poori video me diagonal (top-left se bottom-right, phir wapas) ghumta
@@ -110,16 +117,43 @@ def tts_edge(text, out, voice="hi-IN-MadhurNeural", tries=3):
                 time.sleep(wait)
     raise RuntimeError(f"edge-tts {tries} baar fail: {last_err}")
 
+def _xml_escape(s):
+    return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+             .replace('"', "&quot;").replace("'", "&apos;"))
+
+def curious_opener_ssml():
+    """'Kya aapko pata hai?' — curiosity wali delivery, normal flat nahi.
+    Pitch upar (+18%), 'pata hai' par zor, phir 300ms ka pause — jaise
+    kuch bada batane wala ho. Sirf edge-tts (SSML) ke liye; baaki backends
+    plain text bolte hain."""
+    return ('<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" '
+            'xml:lang="hi-IN"><voice name="hi-IN-MadhurNeural">'
+            '<prosody pitch="+18%" rate="-5%">Kya aapko '
+            '<emphasis level="strong">pata hai</emphasis>?</prosody>'
+            '<break time="300ms"/></voice></speak>')
+
+def lively_ssml(text):
+    """Fact lines ke liye halka pitch lift (+6%) — delivery flat na lage,
+    thodi zinda lage. SSML sirf edge-tts pe chalta hai."""
+    return ('<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" '
+            'xml:lang="hi-IN"><voice name="hi-IN-MadhurNeural">'
+            f'<prosody pitch="+6%">{_xml_escape(text)}</prosody>'
+            '</voice></speak>')
+
 def speed_up(src, out):
     run(["ffmpeg", "-v", "error", "-i", src, "-af", f"atempo={SPEED}",
          "-c:a", "libmp3lame", "-q:a", "3", out, "-y"])
     return out
 
 def make_voice_lines(lines, workdir, tts, key, audio_dir=None):
-    """lines: list of (name, text). Returns {name: sped_mp3_path}."""
+    """lines: list of (name, text) or (name, text, ssml). SSML sirf edge-tts
+    pe use hota hai (expression ke liye); baaki backends plain text bolte hain.
+    Returns {name: sped_mp3_path}."""
     os.makedirs(workdir, exist_ok=True)
     out = {}
-    for name, text in lines:
+    for item in lines:
+        name, text = item[0], item[1]
+        ssml = item[2] if len(item) > 2 else None
         raw = os.path.join(workdir, f"{name}_raw.mp3")
         sped = os.path.join(workdir, f"{name}.mp3")
         if audio_dir:
@@ -130,7 +164,7 @@ def make_voice_lines(lines, workdir, tts, key, audio_dir=None):
         elif tts == "elevenlabs":
             tts_elevenlabs_rest(text, raw, key)
         elif tts == "edge":
-            tts_edge(text, raw)
+            tts_edge(ssml if ssml else text, raw)
             time.sleep(2)  # free endpoint ko rate-limit se bachane ke liye
         else:
             raise ValueError(f"unknown tts backend: {tts}")
@@ -260,23 +294,26 @@ def apply_watermark(src, dst, text, workdir):
 
 # ---------------- One video ----------------
 def build_one(spec, workdir, tts, key, audio_dir, effect_idx, out_mp4, watermark=""):
-    """spec: {hook:{text_hi,caption,clip,clip_start}, facts:[{id,text_hi,caption,
-    clip,clip_dur,crop,card_sub}], cta:{text_hi,caption,clip,clip_start}}"""
+    """spec: {facts:[{id,text_hi,caption,clip,clip_dur,crop,card_sub}],
+    cta:{text_hi,caption,clip,clip_start}}
+    (v4: NO hook. Video opens with a curious 'Kya aapko pata hai?' opener
+    over the first fact's clip, then [FACT card + fact clip] x nf, then CTA.)"""
     os.makedirs(workdir, exist_ok=True)
     stock = os.path.join(workdir, "stock")
     os.makedirs(stock, exist_ok=True)
     facts = spec["facts"]
 
-    # 1) TTS: hook + per-fact intro ("Fact N.") + fact content + CTA
-    lines = [("hook", spec["hook"]["text_hi"]), ("cta", spec["cta"]["text_hi"])]
+    # 1) TTS: curious opener + per-fact intro ("Fact N.") + fact content + CTA
+    lines = [("opener", "क्या आपको पता है?", curious_opener_ssml()),
+             ("cta", spec["cta"]["text_hi"], None)]
     for i, fc in enumerate(facts, 1):
-        lines.append((f"intro{i}", f"Fact {i}."))
-        lines.append((f"f{i}", fc["text_hi"]))
+        lines.append((f"intro{i}", f"Fact {i}.", None))
+        lines.append((f"f{i}", fc["text_hi"], lively_ssml(fc["text_hi"])))
     voice = make_voice_lines(lines, os.path.join(workdir, "voice"), tts, key, audio_dir)
 
     # 2) Length check: 15-30s. Drop facts from the end (min 3) if over 30s.
     def total_dur(nf):
-        t = probe(voice["hook"]) + probe(voice["cta"])
+        t = probe(voice["opener"]) + probe(voice["cta"])
         for i in range(1, nf + 1):
             t += probe(voice[f"intro{i}"]) + probe(voice[f"f{i}"])
         return t
@@ -292,33 +329,33 @@ def build_one(spec, workdir, tts, key, audio_dir, effect_idx, out_mp4, watermark
 
     # 3) Download clips
     clips = {}
-    for key_name, seg in [("hook", spec["hook"]), ("cta", spec["cta"])] + \
+    for key_name, seg in [("cta", spec["cta"])] + \
             [(f"f{i}", fc) for i, fc in enumerate(facts, 1)]:
         cid = seg["clip"]
         path = os.path.join(stock, f"{cid}.mp4")
         download_pexels(cid, path)
         clips[key_name] = path
 
-    # 4) Timeline: hook clip -> [card(intro) + fact clip] x nf -> CTA clip
+    # 4) Timeline: opener (first fact's clip) -> [card(intro) + fact clip] x nf -> CTA clip
     segs, audios, overlays = [], [], []
     t = 0.0
-    # hook segment (fact-1 clip window if hook has no own clip)
-    hook_clip = clips["hook"]
-    hook_dur = probe(voice["hook"])
-    clip_segment(hook_clip, spec["hook"].get("clip_start", 0), hook_dur,
-                 os.path.join(workdir, "seg_hook.mp4"), spec["hook"].get("crop", False))
-    segs.append("seg_hook.mp4")
-    audios.append(voice["hook"])
-    # hook captions (full text, chunked)
-    for ci, chunk in enumerate(chunk_caption(spec["hook"]["caption"])):
-        cd = hook_dur * len(chunk) / len(spec["hook"]["caption"].split())
-        png = os.path.join(workdir, f"cap_hook{ci}.png")
+    # opener segment: first fact's clip, from the start
+    opener_dur = probe(voice["opener"])
+    clip_segment(clips["f1"], 0, opener_dur,
+                 os.path.join(workdir, "seg_opener.mp4"), facts[0].get("crop", False))
+    segs.append("seg_opener.mp4")
+    audios.append(voice["opener"])
+    # opener captions: "Kya Aapko Pata Hai?" (full-voice rule: har bola hua shabd)
+    opener_caption = "Kya Aapko Pata Hai?"
+    words = opener_caption.split()
+    ct = t
+    for ci, chunk in enumerate(chunk_caption(opener_caption)):
+        cd = opener_dur * len(chunk) / len(words)
+        png = os.path.join(workdir, f"cap_opener{ci}.png")
         make_caption_png(chunk, len(chunk) // 2, png)
-        overlays.append((png, t + sum(hook_dur * len(c) / len(spec["hook"]["caption"].split())
-                                      for c in chunk_caption(spec["hook"]["caption"])[:ci]),
-                         t + sum(hook_dur * len(c) / len(spec["hook"]["caption"].split())
-                               for c in chunk_caption(spec["hook"]["caption"])[:ci + 1]) - 0.05))
-    t += hook_dur
+        overlays.append((png, ct + 0.05, ct + cd - 0.05))
+        ct += cd
+    t += opener_dur
 
     for i, fc in enumerate(facts, 1):
         intro_dur = probe(voice[f"intro{i}"])
@@ -332,8 +369,10 @@ def build_one(spec, workdir, tts, key, audio_dir, effect_idx, out_mp4, watermark
         segs.append(f"card{i}.mp4")
         audios.append(voice[f"intro{i}"])
         t += intro_dur
-        # fact clip: starts after the hook window if this clip was the hook clip
+        # fact clip: fact 1 continues its clip right after the opener window
         start = fc.get("clip_start", 0)
+        if i == 1:
+            start = opener_dur
         clip_segment(clips[f"f{i}"], start, fact_dur, os.path.join(workdir, f"seg_f{i}.mp4"),
                      fc.get("crop", False))
         segs.append(f"seg_f{i}.mp4")
@@ -409,12 +448,72 @@ def build_one(spec, workdir, tts, key, audio_dir, effect_idx, out_mp4, watermark
     print(f"BUILT {out_mp4}: {t:.2f}s, {os.path.getsize(out_mp4) / 1e6:.1f} MB")
     return {"duration": t, "facts": nf, "effect": EFFECTS[effect_idx % 8][0]}
 
-def upload_pack(spec, nf, title, out_txt, hook_fact=None):
-    lines = [f"Title: {title}", "", "Description:"]
+def _yt_len(s):
+    """YouTube title length: astral emoji (😱) count as 2 chars (UTF-16 units)."""
+    return len(s.encode("utf-16-le")) // 2
+
+CATEGORY_TAGS = {
+    "animals": "#AnimalFacts",
+    "space": "#SpaceFacts",
+    "food": "#FoodFacts",
+    "history": "#HistoryFacts",
+    "body": "#BodyFacts",
+    "nature": "#NatureFacts",
+    "science": "#ScienceFacts",
+}
+
+def seo_title(vid_no, best_fact):
+    """YouTube title, SEO-friendly — sab kuch title me hi:
+    'Video N | <best fact hook> 😱 ... #tags'
+    N = video number (Video 1, Video 2... continue). Tags: 2 fixed
+    (#AmazingFacts, #HindiFacts) + #Shorts + category tag (jaise #FoodFacts).
+    YouTube titles max 100 chars — zyada ho to trim karte hain: pehle
+    'Amazing Facts Hindi' suffix, phir 4th hashtag, phir core ke aakhri words."""
+    words = best_fact["caption"].split()
+    core = " ".join(words[:6]).rstrip("—-–,.!? ")
+    # Core aadha phrase par na kate (jaise "...gene ka" ya "...aur") — aakhri
+    # shabd postposition/conjunction ho to hata do, kam se kam 3 shabd rakho.
+    _STOP = {"ka", "ki", "ke", "se", "par", "aur", "mein", "me", "ne", "ko",
+             "bhi", "tak", "sa", "per", "ya"}
+    while (len(core.split()) > 3
+           and core.split()[-1].lower().rstrip("—-–,.!? ") in _STOP):
+        core = " ".join(core.split()[:-1]).rstrip("—-–,.!? ")
+    tags = ["#AmazingFacts", "#HindiFacts", "#Shorts"]
+    cat_tag = CATEGORY_TAGS.get((best_fact.get("category") or "").lower())
+    tags.append(cat_tag or "#ViralFacts")
+
+    def build(core, suffix, tags):
+        t = f"Video {vid_no} | {core} 😱"
+        if suffix:
+            t += f" | {suffix}"
+        return t + " " + " ".join(tags)
+
+    title = build(core, "Amazing Facts Hindi", tags)
+    if _yt_len(title) > 100:
+        title = build(core, "", tags)
+    if _yt_len(title) > 100:
+        title = build(core, "", tags[:3])
+    while _yt_len(title) > 100 and len(core.split()) > 3:
+        core = " ".join(core.split()[:-1]).rstrip("—-–,.!? ")
+        title = build(core, "", tags[:3])
+    return title
+
+def title_filename(title):
+    """Video file ka naam = SEO title hi (upload pack me title NAHI hota).
+    Windows me ye characters file naam me allowed nahi: < > : " / \\ | ? *
+    — inhe '-' se badlo, taaki file kahin bhi (PC/phone/Drive) save ho sake.
+    Baaki sab same rehta hai — hashtags aur emoji bhi. YouTube upload karte
+    waqt title apne aap yahi bhar jata hai."""
+    bad = '<>:"/\\|?*'
+    name = "".join("-" if ch in bad else ch for ch in title)
+    name = " ".join(name.split())  # double spaces hatao
+    return name.strip().rstrip(". ") + ".mp4"
+
+def upload_pack(spec, nf, out_txt):
+    lines = ["Description:"]
     lines.append("क्या आप जानते हैं? 🤯")
     emojis = ["👑", "🪐", "🌳", "🦁", "🚀", "🍯"]
-    all_facts = ([hook_fact] if hook_fact else []) + spec["facts"][:nf]
-    for i, fc in enumerate(all_facts):
+    for i, fc in enumerate(spec["facts"][:nf]):
         lines.append(f"{emojis[i % len(emojis)]} {fc['text_hi']}")
     lines.append("कौन सा फैक्ट सबसे ज़्यादा हैरान करने वाला था? कमेंट में बताओ! 👇")
     lines.append("ऐसे ही मज़ेदार फैक्ट्स के लिए फॉलो करो! 🔔")
@@ -435,12 +534,12 @@ def main():
     ap.add_argument("--bank", default="facts_bank.json")
     ap.add_argument("--state", default="state.json")
     ap.add_argument("--out", default="out")
-    ap.add_argument("--spec", help="single-video spec JSON (hook/facts/cta with clips)")
+    ap.add_argument("--spec", help="single-video spec JSON (facts/cta with clips)")
     ap.add_argument("--videos", type=int, default=1, help="videos to build in daily mode")
     ap.add_argument("--tts", default="auto", choices=["auto", "elevenlabs", "edge", "reuse"])
     ap.add_argument("--audio-dir", help="pre-made mp3s for reuse mode")
     ap.add_argument("--effect", type=int, default=None, help="force FACT-card effect 0-7")
-    ap.add_argument("--speed", type=float, default=1.10, help="voice speed-up factor (default 1.10)")
+    ap.add_argument("--speed", type=float, default=1.25, help="voice speed-up factor (default 1.25)")
     ap.add_argument("--watermark", default=None, help="channel name for the moving watermark (default: CHANNEL_NAME env var, else the CHANNEL_NAME constant in this file; empty = no watermark)")
     ap.add_argument("--date", default=None, help="YYYYMMDD label (default: today)")
     args = ap.parse_args()
@@ -464,13 +563,14 @@ def main():
 
     if args.spec:
         spec = json.load(open(args.spec))
+        if "hook" in spec:  # purane spec JSONs me hook hota tha — ab wo Fact 1 ban jata hai
+            spec["facts"] = [spec.pop("hook")] + spec["facts"]
         effect = args.effect if args.effect is not None else 1
         info = build_one(spec, os.path.join(args.out, "work"), tts, key,
                          args.audio_dir, effect,
                          os.path.join(args.out, os.path.basename(args.spec).replace(".json", ".mp4")),
                          watermark)
-        title = spec.get("title", "3 Amazing Facts Jo Aapko Hairan Kar Denge! 😱 #Shorts")
-        upload_pack(spec, info["facts"], title,
+        upload_pack(spec, info["facts"],
                     os.path.join(args.out, "upload_pack.txt"))
         print(json.dumps(info, indent=1))
         return
@@ -480,47 +580,42 @@ def main():
         {"used": [], "total_videos": 0}
     rng = random.Random(f"{datestr}-{state['total_videos']}")
     manifest = []
+    first_vid = state["total_videos"]
     for slot in range(args.videos):
         cands, used = pick_video_facts(bank, state["used"], rng)
-        # HOOK = sabse best fact (highest hook_score): uska text + clip
-        # video kholta hai. Baaki facts numbered (Fact 1, 2, 3...) hote hain.
-        hook_fact = max(cands, key=lambda f: f.get("hook_score", 3))
-        rest = [f for f in cands if f is not hook_fact]
-        hook = {"text_hi": hook_fact["text_hi"], "caption": hook_fact["caption"],
-                "clip": hook_fact["clip"], "clip_start": 0,
-                "crop": hook_fact.get("crop", False)}
+        # v4: NO HOOK — saare 5 facts numbered hote hain (Fact 1..5).
+        # Title ab bhi sabse best fact (highest hook_score) se banta hai.
         cta = {"text_hi": "कौन सा फैक्ट सबसे ज़्यादा हैरान करने वाला था? कमेंट में बताओ!",
                "caption": "Kaunsa Fact Sabse Zyada Hairaan Karne Wala Tha? Comment Mein Batao!",
-               "clip": rest[-1]["clip"], "crop": rest[-1].get("crop", False)}
+               "clip": cands[-1]["clip"], "crop": cands[-1].get("crop", False)}
         facts = []
-        for fc in rest:
+        for fc in cands:
             f = dict(fc)
             f["clip_start"] = 0.0
             facts.append(f)
-        spec = {"hook": hook, "facts": facts, "cta": cta}
+        spec = {"facts": facts, "cta": cta}
         vid_idx = state["total_videos"] + slot
         effect = args.effect if args.effect is not None else vid_idx % 8
         work = os.path.join(args.out, f"work_{datestr}_{slot + 1}")
-        out_mp4 = os.path.join(args.out, f"facts_shorts_{datestr}_{slot + 1}.mp4")
-        # CTA start: last fact's clip, after its segment + 2s gap
-        # (computed inside build_one from f{len} duration; set cta_start hint)
-        info = build_one(spec, work, tts, key, None, effect, out_mp4, watermark)
-        used_facts = [hook_fact["id"]] + [f["id"] for f in spec["facts"][:info["facts"]]]
+        # Pehle temp naam se banao, phir SEO title wala naam do (title ko
+        # final facts chahiye hote hain, jo build ke baad hi pata chalte hain).
+        tmp_mp4 = os.path.join(args.out, f"facts_shorts_{datestr}_{vid_idx + 1}.mp4")
+        info = build_one(spec, work, tts, key, None, effect, tmp_mp4, watermark)
+        used_facts = [f["id"] for f in spec["facts"][:info["facts"]]]
         state["used"].extend(used_facts)
-        first = hook_fact["caption"].split()
-        title = f"{' '.join(first[:5])} 😱 {info['facts'] + 1} Facts Jo Hairaan Kar Denge! #Shorts"
-        if len(title) > 100:
-            title = f"{' '.join(first[:4])} 😱 {info['facts'] + 1} Amazing Facts! #Shorts"
-        upload_pack(spec, info["facts"], title,
-                    os.path.join(args.out, f"upload_pack_{datestr}_{slot + 1}.txt"),
-                    hook_fact=hook_fact)
+        best = max(spec["facts"][:info["facts"]], key=lambda f: f.get("hook_score", 3))
+        title = seo_title(vid_idx + 1, best)
+        out_mp4 = os.path.join(args.out, title_filename(title))
+        os.replace(tmp_mp4, out_mp4)
+        upload_pack(spec, info["facts"],
+                    os.path.join(args.out, f"upload_pack_{datestr}_{vid_idx + 1}.txt"))
         manifest.append({"file": os.path.basename(out_mp4), "title": title, **info,
                          "facts": used_facts, "effect": info["effect"]})
         print(f"video {slot + 1}/{args.videos} done: {title}")
     state["total_videos"] += args.videos
     state["last_run"] = datestr
     json.dump(state, open(args.state, "w"), indent=1, ensure_ascii=False)
-    json.dump(manifest, open(os.path.join(args.out, f"manifest_{datestr}.json"), "w"),
+    json.dump(manifest, open(os.path.join(args.out, f"manifest_{datestr}_{first_vid + 1}_to_{state['total_videos']}.json"), "w"),
               indent=1, ensure_ascii=False)
     print(f"ALL DONE: {args.videos} videos in {args.out}")
 
